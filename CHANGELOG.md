@@ -1,5 +1,15 @@
 # Registro de Cambios - MyAnimeNotes
 
+## [4.1.1] - 2026-12-22
+
+### Mejorado
+
+- La interfaz usa la versión estable de Material 3 Expressive (1.5.0) en lugar de una versión preliminar
+
+### Corregido
+
+- El diálogo de «Borrar toda la lista» actualiza el número de animes si la lista cambia mientras está abierto, por ejemplo al sincronizar con Drive
+
 ## [4.1.0] - 2026-11-08
 
 Versión conjunta con la web 4.1.0: las dos sincronizan la lista con Drive solas y usan los mismos textos.
