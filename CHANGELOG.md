@@ -1,5 +1,13 @@
 # Registro de Cambios - MyAnimeNotes
 
+## [4.2.0] - 2027-01-01
+
+### Mejorado
+
+- Iconos nuevos en toda la app, de la colección Lucide. Su licencia se lee en «Acerca de»
+- Al añadir o editar un anime, el tipo y la demografía elegidos llevan el color de la portada, igual que los géneros y los temas. Antes salían con el color del tema
+- Los filtros de Biblioteca ocupan menos espacio y dejan ver la cuadrícula mientras eliges: el orden va en parejas de botones, y el tipo y la demografía, en una fila cada uno
+
 ## [4.1.1] - 2026-12-22
 
 ### Mejorado
