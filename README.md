@@ -1,6 +1,6 @@
 # MyAnimeNotes
 
-Aplicación para Android que te permite llevar el registro de los animes que estás viendo, los que ya completaste y los que tienes pendientes.
+Lleva la cuenta de los animes que ves: por qué episodio vas, cuáles terminaste y cuáles tienes pendientes. Los añades desde un catálogo, con su portada y sus episodios, y la lista se sincroniza con tu Google Drive y con la [versión web](https://m3myanimenotes.vercel.app/).
 
 ## Capturas de pantalla
 
